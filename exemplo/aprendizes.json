@@ -1,0 +1,71 @@
+{
+  "aprendizes": [
+    {
+      "nome": "Ana",
+      "fala": "português",
+      "aprende": "inglês",
+      "nivel": "B1",
+      "disponibilidade": [
+        "seg 19h",
+        "qua 19h"
+      ],
+      "temas": [
+        "cinema",
+        "viagem"
+      ]
+    },
+    {
+      "nome": "Ben",
+      "fala": "inglês",
+      "aprende": "português",
+      "nivel": "A2",
+      "disponibilidade": [
+        "seg 19h",
+        "sex 18h"
+      ],
+      "temas": [
+        "cinema",
+        "música"
+      ]
+    },
+    {
+      "nome": "Gabi",
+      "fala": "português",
+      "aprende": "francês",
+      "nivel": "A1",
+      "disponibilidade": [
+        "sex 18h",
+        "sáb 10h"
+      ],
+      "temas": [
+        "culinária"
+      ]
+    },
+    {
+      "nome": "Hugo",
+      "fala": "francês",
+      "aprende": "português",
+      "nivel": "B1",
+      "disponibilidade": [
+        "sáb 10h",
+        "sex 18h"
+      ],
+      "temas": [
+        "culinária",
+        "viagem"
+      ]
+    },
+    {
+      "nome": "Ivy",
+      "fala": "japonês",
+      "aprende": "português",
+      "nivel": "A2",
+      "disponibilidade": [
+        "dom 11h"
+      ],
+      "temas": [
+        "cinema"
+      ]
+    }
+  ]
+}
