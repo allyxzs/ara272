@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="296" viewBox="0 0 880 296">
+<rect width="880" height="296" fill="#04121f"/>
+<text x="36" y="48" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f0f9ff">Pares de troca — pontuação do pareamento</text>
+<text x="36" y="76" font-family="sans-serif" font-size="14" fill="#7dd3fc">complementaridade, horários e temas em comum (demo offline)</text>
+<text x="36" y="124" font-family="sans-serif" font-size="15" fill="#e0f2fe">Gabi × Hugo (português ↔ francês)</text>
+<rect x="360" y="108" width="370" height="20" rx="10" fill="#0c2a42"/>
+<rect x="360" y="108" width="333" height="20" rx="10" fill="#38bdf8"/>
+<text x="744" y="124" font-family="sans-serif" font-size="15" font-weight="bold" fill="#bae6fd">90</text>
+<text x="36" y="168" font-family="sans-serif" font-size="15" fill="#e0f2fe">Ana × Ben (português ↔ inglês)</text>
+<rect x="360" y="152" width="370" height="20" rx="10" fill="#0c2a42"/>
+<rect x="360" y="152" width="259" height="20" rx="10" fill="#38bdf8"/>
+<text x="744" y="168" font-family="sans-serif" font-size="15" font-weight="bold" fill="#bae6fd">70</text>
+<text x="36" y="212" font-family="sans-serif" font-size="15" fill="#e0f2fe">Eva × Finn (alemão ↔ inglês)</text>
+<rect x="360" y="196" width="370" height="20" rx="10" fill="#0c2a42"/>
+<rect x="360" y="196" width="259" height="20" rx="10" fill="#38bdf8"/>
+<text x="744" y="212" font-family="sans-serif" font-size="15" font-weight="bold" fill="#bae6fd">70</text>
+<text x="36" y="256" font-family="sans-serif" font-size="15" fill="#e0f2fe">Clara × Diego (espanhol ↔ português)</text>
+<rect x="360" y="240" width="370" height="20" rx="10" fill="#0c2a42"/>
+<rect x="360" y="240" width="222" height="20" rx="10" fill="#38bdf8"/>
+<text x="744" y="256" font-family="sans-serif" font-size="15" font-weight="bold" fill="#bae6fd">60</text>
+</svg>
